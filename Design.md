@@ -1,0 +1,1 @@
+design patterns justification and usage, SOLID application

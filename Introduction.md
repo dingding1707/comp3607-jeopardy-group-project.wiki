@@ -2,9 +2,9 @@
 
 | Name | Student ID | Github Username |
 |------|------------|-----------------|
-| Daria Hypolite| 816040068 | dingding1707 |
+| Daria Hypolite| put id here | dingding1707 |
 | Sonali Maharaj | 816034459 | lillyem |
-| Sonia Mohammed | (put id here) | soniarosem |
+| Sonia Mohammed | 816040068 | soniarosem |
 
 
 ## Project Scope

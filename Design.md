@@ -19,27 +19,27 @@
 
 # SOLID Applications
 ## Single Responsibility Principle(SRP)
-CSVParser only handles CSV parsing.
-CsvGameEventLogger only handles event logging to CSV files.
-TextSummaryReportGenerator only manages player data and scoring.
-Player only manages player data and scoring.
-Question only represents a game question.
+* CSVParser only handles CSV parsing.
+* CsvGameEventLogger only handles event logging to CSV files.
+* TextSummaryReportGenerator only manages player data and scoring.
+* Player only manages player data and scoring.
+* Question only represents a game question.
 
 ## Open/Closed Principle(OCP)
-New file formats can be added to GameDataLoader.
-New report formats can be added to SummaryReportGenerator.
-New logging destinations can be added to GameEventLogger.
+* New file formats can be added to GameDataLoader.
+* New report formats can be added to SummaryReportGenerator.
+* New logging destinations can be added to GameEventLogger.
 
 ## Liskov Substitution Principle(LSP)
-GameDataLoader implementations can be used interchangeably.
-GameEventLogger implementations provide the same logging interface.
-SummaryReportGenerator implementation generate reports consistently.
+* GameDataLoader implementations can be used interchangeably.
+* GameEventLogger implementations provide the same logging interface.
+* SummaryReportGenerator implementation generate reports consistently.
 
 ## Interface Segregation Principle(ISP)
-GameDataLoader only has file loading methods for implementation.
-GameEventLogger only has logging methods for implementation.
-SummaryReportGenerator only has report generation methods for implementation.
+* GameDataLoader only has file loading methods for implementation.
+* GameEventLogger only has logging methods for implementation.
+* SummaryReportGenerator only has report generation methods for implementation.
 
 ## Dependency Inversion Principle(DIP)
-GameController depends on GameDataLoader interface and not concrete parsers.
-Game depends on GameEventLogger and SummaryReportGenerator interfaces.
+* GameController depends on GameDataLoader interface and not concrete parsers.
+* Game depends on GameEventLogger and SummaryReportGenerator interfaces.

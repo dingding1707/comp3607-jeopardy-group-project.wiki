@@ -25,7 +25,7 @@ This project is a Java Swing application built using Maven.
 | `src/main/java/com/jeopardy/model`               | Core model classes (`Question`, `Category`, `Player`, etc.) |
 | `src/main/java/com/jeopardy/service`             | Game logic, scoring strategies, data loaders        |
 | `src/main/java/com/jeopardy/user_interface`      | Swing GUI classes                                   |
-| `src/test`                                       | JUnit test classes                                  |
+| `src/test/java/com/jeopardy/scenarios`           | JUnit test classes                                  |
 
 ## Building the Project
 
@@ -39,9 +39,10 @@ This project is a Java Swing application built using Maven.
 
 ## Running the Application
 
-| Method                    | Command                                                                 |
+| Terminal                    | Command                                                                 |
 |--------------------------|--------------------------------------------------------------------------|
-| **Using Maven**          | `mvn exec:java -Dexec.mainClass="com.jeopardy.user_interface.JeopardyGuiApp"` |
+| **Command Prompt**          | `mvn exec:java -Dexec.mainClass="com.jeopardy.user_interface.JeopardyGuiApp"` |
+| **PowerShell**          | `mvn --% exec:java -Dexec.mainClass="com.jeopardy.user_interface.JeopardyGuiApp"` |
 
 
 

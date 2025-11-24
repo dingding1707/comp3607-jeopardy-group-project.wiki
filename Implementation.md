@@ -1,4 +1,3 @@
-# Implementation
 ## Environment Setup
 
 This project is a Java Swing application built using Maven.

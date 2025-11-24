@@ -1,4 +1,4 @@
-# Design Patterns Implemented
+# Design Patterns Implemented (more design patterns to be added)
 ## Factory Pattern
 **Usage:** GameDataLoaderFactory to create file parsers based on file extensions.
 **Justification:** Used for centralised object creation so that it is easy to add new file formats and the client does not need to know concrete parser classes.

@@ -1,29 +1,25 @@
-# Project Documentation
+# Project Documentation (scope to be added)
 
 This GitHub Wiki is organized into several pages, each covering a different part of the
 Multi-Player Jeopardy Game project. The structure is designed to match the COMP3607
 documentation requirements.
 
-## Wiki Structure
+# Team
+**Daria Hypolite - Core Game Logic**
+* Game state and player management.
+* Scoring system.
+* Question and category organisation.
+* Game loop and component integration.
 
-- **Introduction**  
-  Provides a summary of the project, its purpose, scope, and team information.
+**Sonia Mohammed - Data Input/Output and File Processing**
+* Multi-format file parsing.
+* Report generation.
+* Process mining log implementation.
+* Data Validation and error handling.
 
-- **Design**  
-  Describes the system architecture, design patterns used, SOLID principles, and the overall
-  reasoning behind the design choices.
-
-- **Class Diagram**  
-  Contains the UML class diagram with explanations of key relationships and components.
-
-- **Implementation**  
-  Explains how to run the project, file format details, dependencies, and important implementation notes.
-
-- **Test Summary**  
-  Summarizes the JUnit test suite, coverage, and validation of major system features.
-
-- **Demo Video Link**  
-  Contains the link to the gameplay demo video required for the project.
-
-
+**Sonali Maharaj - User Interface and Event Implementation**
+* Swing-based GUI.
+* Event logging system.
+* UX and input validation.
+* System integration and process mining.
 

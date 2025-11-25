@@ -27,3 +27,6 @@ documentation requirements.
 
 - **Reflection Video Link**  
   Contains the link to the reflection video required for the project.
+
+- **AI Usage**  
+  Contains a table detailing AI usage for the project's duration, inclusive of AI prompts used, code generated, dates used, group member, all usage of AI support.
